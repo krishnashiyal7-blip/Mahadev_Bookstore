@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#F5F0E6">
+  <title>Reviews &amp; Ratings | MAHADEV BOOKSTORE</title>
+  <link rel="stylesheet" href="style.css"><script src="app.js" defer></script>
+</head>
+<body data-page="reviews"><div id="site-header"></div><main>
+  <section class="page-hero"><div class="section"><span class="eyebrow">STUDENT FEEDBACK</span><h1>Reviews <em>&amp; ratings.</em></h1><p>Share a helpful review after reading a book from Mahadev Bookstore.</p></div></section>
+  <section class="section section-space reviews-layout">
+    <form class="form-card" id="review-form">
+      <h2>Write a review</h2>
+      <label>Book<select name="bookId" id="review-book" required></select></label>
+      <fieldset class="rating-field"><legend>Rating</legend>
+        <label><input type="radio" name="rating" value="5" required> 5 stars</label>
+        <label><input type="radio" name="rating" value="4"> 4 stars</label>
+        <label><input type="radio" name="rating" value="3"> 3 stars</label>
+        <label><input type="radio" name="rating" value="2"> 2 stars</label>
+        <label><input type="radio" name="rating" value="1"> 1 star</label>
+      </fieldset>
+      <label>Your comment<textarea name="comment" rows="5" required minlength="10" maxlength="2000"></textarea></label>
+      <p class="form-message" id="review-message" aria-live="polite"></p>
+      <button class="button button-dark button-full" type="submit">Submit review</button>
+    </form>
+    <div><div class="section-heading"><div><span class="eyebrow">RECENT REVIEWS</span><h2>What students say</h2></div></div><div id="reviews-list" class="reviews-list"></div></div>
+  </section>
+</main><div id="site-footer"></div></body>
+</html>

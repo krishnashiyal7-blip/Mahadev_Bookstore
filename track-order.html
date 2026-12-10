@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#F5F0E6">
+  <title>Track Order | MAHADEV BOOKSTORE</title>
+  <link rel="stylesheet" href="style.css"><script src="app.js" defer></script>
+</head>
+<body data-page="track"><div id="site-header"></div><main>
+  <section class="section section-space track-layout">
+    <div class="profile-heading"><span class="eyebrow">ORDER STATUS</span><h1>Track your order</h1><p>Enter the order ID and account email used while placing the order.</p></div>
+    <form class="form-card" id="track-form">
+      <h2>Find an order</h2>
+      <label>Order ID<input name="id" placeholder="MD-XXXXXXXXXXXX" required></label>
+      <label>Email address<input name="email" type="email" autocomplete="email" required></label>
+      <p class="form-message" id="track-message" aria-live="polite"></p>
+      <button class="button button-dark button-full" type="submit">Track order</button>
+    </form>
+    <div id="track-result" class="track-result"></div>
+  </section>
+</main><div id="site-footer"></div></body>
+</html>

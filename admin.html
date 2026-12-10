@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#F5F0E6">
+  <title>Admin Dashboard | MAHADEV BOOKSTORE</title>
+  <link rel="stylesheet" href="style.css"><script src="app.js" defer></script>
+</head>
+<body data-page="admin"><div id="site-header"></div><main>
+  <section class="section section-space" id="admin-login-view">
+    <div class="auth-layout"><div class="auth-intro"><span class="eyebrow">ADMIN ACCESS</span><h1>Bookstore dashboard.</h1><p>Manage catalog, customers, orders and messages.</p></div>
+    <form class="form-card" id="admin-login-form"><h2>Administrator sign in</h2><label>Email address<input name="email" type="email" autocomplete="username" required></label><label>Password<input name="password" type="password" autocomplete="current-password" required></label><p class="form-message" id="admin-login-message" aria-live="polite"></p><button class="button button-dark button-full" type="submit">Sign in</button></form></div>
+  </section>
+  <section class="section section-space admin-dashboard" id="admin-dashboard-view" hidden>
+    <div class="admin-heading"><div><span class="eyebrow">STORE MANAGEMENT</span><h1>Admin Dashboard</h1></div><button class="button button-outline" id="admin-logout" type="button">Sign out</button></div>
+    <div class="admin-stats" id="admin-stats"></div>
+    <div class="admin-tabs" role="tablist">
+      <button type="button" class="admin-tab is-active" data-admin-tab="books">Books</button>
+      <button type="button" class="admin-tab" data-admin-tab="categories">Categories</button>
+      <button type="button" class="admin-tab" data-admin-tab="customers">Customers</button>
+      <button type="button" class="admin-tab" data-admin-tab="orders">Orders</button>
+      <button type="button" class="admin-tab" data-admin-tab="messages">Messages</button>
+      <button type="button" class="admin-tab" data-admin-tab="reviews">Reviews</button>
+    </div>
+    <div id="admin-panel" class="admin-panel"></div>
+  </section>
+</main><div id="site-footer"></div></body>
+</html>

@@ -1,0 +1,3 @@
+<FilesMatch "^(config\.local\.php|\.env)$">
+  Require all denied
+</FilesMatch>

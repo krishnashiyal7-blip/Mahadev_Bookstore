@@ -1,0 +1,13 @@
+{
+  "name": "mahadev-bookstore",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MAHADEV BOOKSTORE static storefront with a Razorpay Test Mode backend",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  }
+}

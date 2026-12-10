@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#F5F0E6">
+  <title>Books | MAHADEV BOOKSTORE</title>
+  <link rel="stylesheet" href="style.css"><script src="app.js" defer></script>
+</head>
+<body data-page="books"><div id="site-header"></div><main>
+  <section class="page-hero"><div class="section"><span class="eyebrow">THE BOOKSHELF</span><h1>Find your next<br><em>favorite read.</em></h1><p>Useful, well-loved books for the subjects you’re studying and the goals you’re chasing.</p></div></section>
+  <section class="section section-space">
+    <div class="catalog-tools"><label class="search-box"><span aria-hidden="true">⌕</span><input id="book-search" type="search" placeholder="Search title, author or subject…" aria-label="Search books"></label><label class="select-label"><span class="sr-only">Filter by category</span><select id="category-filter"><option value="">All categories</option><option value="12 COMMERCE">12 COMMERCE</option><option value="BCA">BCA</option><option value="MCA">MCA</option></select></label><label class="select-label" hidden><span class="sr-only">Filter by semester</span><select id="semester-filter"><option value="">All semesters</option><option value="1">Semester 1</option><option value="2">Semester 2</option><option value="3">Semester 3</option><option value="4">Semester 4</option></select></label></div>
+    <p class="result-count" id="result-count" aria-live="polite"></p><div class="book-grid" id="all-books"></div>
+  </section>
+</main><div id="site-footer"></div></body></html>

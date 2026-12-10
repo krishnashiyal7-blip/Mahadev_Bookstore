@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#F5F0E6">
+  <title>My Profile | MAHADEV BOOKSTORE</title>
+  <link rel="stylesheet" href="style.css"><script src="app.js" defer></script>
+</head>
+<body data-page="profile"><div id="site-header"></div><main>
+  <section class="section section-space profile-layout">
+    <div class="profile-heading"><span class="eyebrow">ACCOUNT DETAILS</span><h1>My Profile</h1><p>Update the details used for your account and future orders.</p></div>
+    <form class="form-card" id="profile-form">
+      <h2>Personal information</h2>
+      <label>Full name<input name="name" autocomplete="name" required minlength="2"></label>
+      <label>Email address<input name="email" type="email" autocomplete="email" required></label>
+      <label>Phone number<input name="phone" type="tel" autocomplete="tel" pattern="[+]?[0-9 ()-]{7,24}"></label>
+      <label>Delivery address<textarea name="address" rows="3" autocomplete="street-address"></textarea></label>
+      <label>City<input name="city" autocomplete="address-level2"></label>
+      <label>New password <small>Leave blank to keep your current password.</small><input name="password" type="password" autocomplete="new-password" minlength="6"></label>
+      <p class="form-message" id="profile-message" aria-live="polite"></p>
+      <button class="button button-dark button-full" type="submit">Save changes</button>
+    </form>
+  </section>
+</main><div id="site-footer"></div></body>
+</html>
